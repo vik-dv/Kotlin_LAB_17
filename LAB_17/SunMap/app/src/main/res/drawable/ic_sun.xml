@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Фон -->
+    <path
+        android:fillColor="#FFF3CD"
+        android:pathData="M0,0 H108 V108 H0 Z" />
+
+    <!-- Солнце -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M54,31
+                          A23,23 0,1 1,54 77
+                          A23,23 0,1 1,54 31" />
+
+    <!-- Лучи солнца -->
+    <path
+        android:strokeColor="#FF9800"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M54,11 L54,22
+                          M54,86 L54,97
+                          M11,54 L22,54
+                          M86,54 L97,54
+                          M24,24 L32,32
+                          M76,76 L84,84
+                          M24,84 L32,76
+                          M76,32 L84,24" />
+
+</vector>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#858350"
+    tools:context=".MainActivity">
+
+    <!-- Главный экран -->
+    <FrameLayout
+        android:id="@+id/mapScreen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Контейнер карты 2ГИС -->
+        <FrameLayout
+            android:id="@+id/mapContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <!-- Название выбранного города -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:layout_margin="16dp"
+            app:cardBackgroundColor="#858350"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:strokeWidth="0dp">
+
+            <TextView
+                android:id="@+id/tvCity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="16dp"
+                android:text="Санкт-Петербург"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Кнопки масштабирования карты -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|end"
+            android:layout_marginEnd="16dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <!-- Увеличение масштаба -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnZoomIn"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:contentDescription="Увеличить масштаб"
+                android:insetLeft="0dp"
+                android:insetTop="0dp"
+                android:insetRight="0dp"
+                android:insetBottom="0dp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:padding="0dp"
+                android:text="+"
+                android:textColor="#FFFFFF"
+                android:textSize="28sp"
+                app:backgroundTint="#858350"
+                app:cornerRadius="14dp" />
+
+            <!-- Уменьшение масштаба -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnZoomOut"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:contentDescription="Уменьшить масштаб"
+                android:insetLeft="0dp"
+                android:insetTop="0dp"
+                android:insetRight="0dp"
+                android:insetBottom="0dp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:padding="0dp"
+                android:text="−"
+                android:textColor="#FFFFFF"
+                android:textSize="28sp"
+                app:backgroundTint="#858350"
+                app:cornerRadius="14dp" />
+
+        </LinearLayout>
+
+        <!-- Нижняя панель кнопок -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp"
+            android:orientation="vertical">
+
+            <!-- Выбор города -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnChangeCity"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Выбрать город"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                app:backgroundTint="#858350"
+                app:cornerRadius="16dp"
+                app:elevation="6dp" />
+
+            <!-- Переход на экран погоды -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnWeather"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="8dp"
+                android:text="Погода"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                app:backgroundTint="#858350"
+                app:cornerRadius="16dp"
+                app:elevation="6dp"
+                app:icon="@drawable/ic_weather_clear"
+                app:iconGravity="textStart"
+                app:iconPadding="12dp"
+                app:iconSize="28dp"
+                app:iconTint="@null" />
+
+        </LinearLayout>
+
+        <!-- Индикатор загрузки -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:indeterminateTint="#858350"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+    <!-- Контейнер погодного фрагмента -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FFFFFF"
+        android:visibility="gone" />
+
+</FrameLayout>

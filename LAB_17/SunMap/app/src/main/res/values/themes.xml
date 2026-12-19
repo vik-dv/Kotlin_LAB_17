@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Основная тема приложения -->
+    <style
+        name="Theme.SunMap"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#858350</item>
+        <item name="colorPrimaryVariant">#555431</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#FFD54F</item>
+        <item name="colorSecondaryVariant">#FFC107</item>
+        <item name="colorOnSecondary">#000000</item>
+
+        <item name="android:statusBarColor">#555431</item>
+        <item name="android:navigationBarColor">#555431</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="android:windowBackground">#858350</item>
+
+    </style>
+
+    <!-- Тема экрана загрузки -->
+    <style
+        name="Theme.SunMap.Splash"
+        parent="Theme.SunMap">
+
+        <item name="android:windowBackground">#858350</item>
+        <item name="android:statusBarColor">#858350</item>
+        <item name="android:navigationBarColor">#858350</item>
+        <item name="android:windowFullscreen">true</item>
+
+    </style>
+
+</resources>

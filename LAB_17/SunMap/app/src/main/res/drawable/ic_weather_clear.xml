@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Основная часть солнца -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="
+            M50,25
+            A25,25 0,1 1,50 75
+            A25,25 0,1 1,50 25 Z" />
+
+    <!-- Внутренняя часть солнца -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="
+            M50,32
+            A18,18 0,1 1,50 68
+            A18,18 0,1 1,50 32 Z" />
+
+    <!-- Лучи солнца -->
+    <path
+        android:strokeColor="#FFB300"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="
+            M50,5 V15
+            M50,85 V95
+            M5,50 H15
+            M85,50 H95
+            M18,18 L25,25
+            M75,75 L82,82
+            M18,82 L25,75
+            M75,25 L82,18" />
+
+</vector>

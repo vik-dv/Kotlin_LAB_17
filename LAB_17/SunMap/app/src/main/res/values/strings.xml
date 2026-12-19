@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SunMap</string>
+    <string name="splash_subtitle">Карты и погода</string>
+    <string name="sun_description">Солнце</string>
+</resources>
